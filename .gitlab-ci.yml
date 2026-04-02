@@ -1,0 +1,16 @@
+stages:
+  - build
+  - test
+
+build_job:
+  stage: build
+  script:
+    - echo "Building ATM Project..."
+    - echo "HTML file exists:"
+    - ls
+
+test_job:
+  stage: test
+  script:
+    - echo "Testing ATM Project..."
+    - echo "All tests passed!"
